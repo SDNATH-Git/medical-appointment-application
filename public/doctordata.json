@@ -1,0 +1,147 @@
+ [
+    {
+      "id": 1,
+      "img": "https://i.ibb.co.com/mrQYLQcg/b8.jpg",
+      "name": "Dr. Afsana Rahman",
+      "education": "MBBS, FCPS (Cardiology)",
+      "speciality": "Cardiologist",
+      "experience": "10 years",
+      "registration_number": "DMC-10234",
+      "chamber": "Square Hospital, Dhaka",
+      "available_days": ["Sunday", "Tuesday", "Thursday"],
+      "fee": 1000
+    },
+    {
+      "id": 2,
+      "img": "https://i.ibb.co.com/4wr8wZjF/b01.jpg",
+      "name": "Dr. Kamrul Hasan",
+      "education": "MBBS, MD (Dermatology)",
+      "speciality": "Dermatologist",
+      "experience": "8 years",
+      "registration_number": "DMC-11235",
+      "chamber": "Apollo Hospital, Dhaka",
+      "available_days": ["Monday", "Wednesday"],
+      "fee": 800
+    },
+    {
+      "id": 3,
+      "img": "https://i.ibb.co.com/7xy3kBVx/b2.jpg",
+      "name": "Dr. Fahim Ahmed",
+      "education": "MBBS, FCPS (Surgery)",
+      "speciality": "General Surgeon",
+      "experience": "12 years",
+      "registration_number": "DMC-12345",
+      "chamber": "United Hospital, Dhaka",
+      "available_days": ["Sunday", "Tuesday"],
+      "fee": 1200
+    },
+    {
+      "id": 4,
+      "img": "https://i.ibb.co.com/tMpn0xPg/b9.jpg",
+      "name": "Dr. Nusrat Jahan",
+      "education": "MBBS, MS (Gynae)",
+      "speciality": "Gynecologist",
+      "experience": "9 years",
+      "registration_number": "DMC-13456",
+      "chamber": "Popular Diagnostic, Dhanmondi",
+      "available_days": ["Saturday", "Monday", "Wednesday"],
+      "fee": 900
+    },
+    {
+      "id": 5,
+      "img": "https://i.ibb.co.com/s9dgQCqF/b3.jpg",
+      "name": "Dr. Tariq Hossain",
+      "education": "MBBS, MD (Neurology)",
+      "speciality": "Neurologist",
+      "experience": "15 years",
+      "registration_number": "DMC-14567",
+      "chamber": "LabAid Hospital, Dhaka",
+      "available_days": ["Sunday", "Tuesday", "Thursday"],
+      "fee": 1500
+    },
+    {
+      "id": 6,
+      "img": "https://i.ibb.co.com/mCF8B81j/b10.jpg",
+      "name": "Dr. Sadia Haque",
+      "education": "MBBS, FCPS (Pediatrics)",
+      "speciality": "Child Specialist",
+      "experience": "7 years",
+      "registration_number": "DMC-15678",
+      "chamber": "Ibn Sina Hospital, Dhanmondi",
+      "available_days": ["Monday", "Wednesday", "Friday"],
+      "fee": 700
+    },
+    {
+      "id": 7,
+      "img": "https://i.ibb.co.com/xtff1fTc/b4.jpg",
+      "name": "Dr. Masud Rana",
+      "education": "MBBS, MS (Orthopedics)",
+      "speciality": "Orthopedic Surgeon",
+      "experience": "11 years",
+      "registration_number": "DMC-16789",
+      "chamber": "Bangladesh Specialized Hospital",
+      "available_days": ["Sunday", "Tuesday", "Thursday"],
+      "fee": 1100
+    },
+    {
+      "id": 8,
+      "img": "https://i.ibb.co.com/tjjc3R6/b11.jpg",
+      "name": "Dr. Shahana Akter",
+      "education": "MBBS, FCPS (Ophthalmology)",
+      "speciality": "Eye Specialist",
+      "experience": "6 years",
+      "registration_number": "DMC-17890",
+      "chamber": "Vision Eye Hospital, Dhaka",
+      "available_days": ["Saturday", "Monday", "Wednesday"],
+      "fee": 600
+    },
+    {
+      "id": 9,
+      "img": "https://i.ibb.co.com/XfK1fkg2/b5.jpg",
+      "name": "Dr. Rahim Uddin",
+      "education": "MBBS, MD (Nephrology)",
+      "speciality": "Kidney Specialist",
+      "experience": "13 years",
+      "registration_number": "DMC-18901",
+      "chamber": "Anwar Khan Modern Hospital",
+      "available_days": ["Sunday", "Tuesday", "Thursday"],
+      "fee": 1400
+    },
+    {
+      "id": 10,
+      "img": "https://i.ibb.co.com/7dqbwLbV/b12.jpg",
+      "name": "Dr. Sharmin Sultana",
+      "education": "MBBS, FCPS (Psychiatry)",
+      "speciality": "Psychiatrist",
+      "experience": "9 years",
+      "registration_number": "DMC-19012",
+      "chamber": "Mental Health Center, Dhaka",
+      "available_days": ["Saturday", "Monday"],
+      "fee": 850
+    },
+    {
+      "id": 11,
+      "img": "https://i.ibb.co.com/DD75mcjQ/b6.jpg",
+      "name": "Dr. Habibur Rahman",
+      "education": "MBBS, MS (ENT)",
+      "speciality": "ENT Specialist",
+      "experience": "10 years",
+      "registration_number": "DMC-20123",
+      "chamber": "ENT Care, Mirpur",
+      "available_days": ["Sunday", "Wednesday", "Friday"],
+      "fee": 750
+    },
+    {
+      "id": 12,
+      "img": "https://i.ibb.co.com/93T25yJ7/b03.jpg",
+      "name": "Dr. Lamia Chowdhury",
+      "education": "MBBS, MD (Endocrinology)",
+      "speciality": "Diabetes & Hormone Specialist",
+      "experience": "8 years",
+      "registration_number": "DMC-21234",
+      "chamber": "Medinova Medical Services",
+      "available_days": ["Monday", "Thursday"],
+      "fee": 950
+    }
+  ]
+
