@@ -2,6 +2,7 @@ import React from 'react';
 import { FaRegRegistered } from "react-icons/fa";
 import { BsExclamationSquare } from "react-icons/bs";
 import { useLoaderData, useParams } from 'react-router';
+import { toast } from 'react-toastify';
 
 const DoctorDetails = () => {
 
@@ -11,6 +12,30 @@ const DoctorDetails = () => {
     const SingleDoctor = DoctorData.find(Doctor => Doctor.id === DoctorId);
     const { img, education, name, speciality, experience, registration_number, chamber, available_days, fee } = SingleDoctor;
     console.log(SingleDoctor);
+
+
+
+    const handleAppointment = () => {
+        const storedAppointments = JSON.parse(localStorage.getItem('appointments')) || [];
+        const isAlreadyBooked = storedAppointments.find(appointment => appointment.id === DoctorId);
+
+        if (isAlreadyBooked) {
+            toast.error('You already booked an appointment with this doctor!');
+        } else {
+            const newAppointment = {
+                id: DoctorId,
+                name,
+                fee,
+                education,
+                speciality,
+                img
+            };
+            localStorage.setItem('appointments', JSON.stringify([...storedAppointments, newAppointment]));
+            toast.success(`Appointment booked with Dr. ${name}`);
+            navigate('/bookings');
+        }
+    };
+
 
 
     return (
@@ -58,7 +83,11 @@ const DoctorDetails = () => {
                         <p className='border border-dashed border-gray-400 mb-4'></p>
 
                         <h2 className='flex md:items-center gap-2 text-[#FFA000] bg-[#FFA0001A] p-3 rounded-3xl text-xs font-bold md:w-[85%]'><BsExclamationSquare size={16} /> Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</h2>
-                        <button className='btn text-white bg-[#176AE5] my-4 rounded-3xl w-full'>Book Appointment Now</button>
+
+                        <button onClick={handleAppointment}
+                            className='btn text-white bg-[#176AE5] my-4 rounded-3xl w-full'>
+                            Book Appointment Now
+                        </button>
                     </div>
 
 
