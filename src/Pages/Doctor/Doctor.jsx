@@ -1,9 +1,10 @@
 import React from 'react';
 import { FaRegRegistered } from "react-icons/fa";
+import { Link } from 'react-router';
 
 const Doctor = ({ singeldoctor }) => {
     // console.log(singeldoctor);
-    const { img, education, name, speciality, experience, registration_number, } = singeldoctor;
+    const { img, education, name, speciality, experience, registration_number, id } = singeldoctor;
 
     return (
         <div className=''>
@@ -24,9 +25,12 @@ const Doctor = ({ singeldoctor }) => {
                     <p>{education} - {speciality}</p>
                     <p className='border border-dashed border-gray-400'></p>
                     <h1 className='flex items-center gap-2'><FaRegRegistered size={16} /> Reg No : {registration_number}</h1>
-                    <div className="card-actions ">
-                        <button className="btn text-[#176AE5] border border-[#176AE5] rounded-3xl w-full ">View Details</button>
-                    </div>
+
+                    <Link to={`/doctorDetails/${id}`}>
+                        <div className="card-actions ">
+                            <button className="btn text-[#176AE5] border border-[#176AE5] rounded-3xl w-full ">View Details</button>
+                        </div>
+                    </Link>
                 </div>
             </div>
 

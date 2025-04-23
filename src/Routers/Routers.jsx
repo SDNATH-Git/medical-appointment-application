@@ -9,6 +9,7 @@ import Bookings from '../Pages/Bookings/Bookings';
 import ErrorPage from '../Pages/ErrorPage/ErrorPage';
 import Blogs from '../Pages/Blogs/Blogs';
 import Contact from '../Pages/Contact/Contact'
+import DoctorDetails from '../Pages/DoctorDetails/DoctorDetails';
 
 export const router = createBrowserRouter([
     {
@@ -33,6 +34,11 @@ export const router = createBrowserRouter([
             {
                 path: "/Contact",
                 Component: Contact,
+            },
+            {
+                path:"/doctorDetails/:id",
+                loader:(()=>fetch("./doctordata.json")),
+                Component: DoctorDetails,
             }
 
 
