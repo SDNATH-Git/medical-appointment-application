@@ -48,7 +48,7 @@ const Bookings = () => {
 
     return (
         <div className='bg-[#EFEFEF] min-h-screen py-10 px-4'>
-            <div className='max-w-5xl mx-auto'>
+            <div className='w-11/12 mx-auto'>
                 {appointments.length > 0 && (
                     <div className='bg-white p-6 rounded-xl shadow-md mb-10'>
                         <ResponsiveContainer width='100%' height={300}>
