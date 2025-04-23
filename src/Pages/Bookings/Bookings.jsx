@@ -5,6 +5,7 @@ import {
     BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer,
 } from 'recharts';
 import { toast } from 'react-toastify';
+import { Cell } from 'recharts';
 
 
 const Bookings = () => {
@@ -24,14 +25,30 @@ const Bookings = () => {
 
     // Chart Data Preparation
     const chartData = appointments.map(doc => ({
-        name: doc.name.split(' ')[1] || doc.name, // Simplify name
+        name: doc.name || doc.name,
         fee: parseInt(doc.fee),
     }));
 
+    const TriangleBar = (props) => {
+        const { fill, x, y, width, height } = props;
+
+        return (
+            <path
+                d={`M${x},${y + height}
+         L${x + width / 2},${y}
+         L${x + width},${y + height}
+         Z`}
+                fill={fill}
+            />
+        );
+    };
+
+    const colors = ['#8884d8', '#82ca9d', '#ffc658', '#ff7f50', '#00C49F'];
+
+
     return (
-        <div className='bg-[#F9F9F9] min-h-screen py-10 px-4'>
+        <div className='bg-[#EFEFEF] min-h-screen py-10 px-4'>
             <div className='max-w-5xl mx-auto'>
-                {/* Chart */}
                 {appointments.length > 0 && (
                     <div className='bg-white p-6 rounded-xl shadow-md mb-10'>
                         <ResponsiveContainer width='100%' height={300}>
@@ -39,9 +56,18 @@ const Bookings = () => {
                                 <XAxis dataKey="name" />
                                 <YAxis />
                                 <Tooltip />
-                                <Bar dataKey="fee" fill="#00BFFF" radius={[10, 10, 0, 0]} />
+                                <Bar
+                                    dataKey="fee"
+                                    shape={<TriangleBar />}
+                                    label={{ position: 'top' }}
+                                >
+                                    {chartData.map((entry, index) => (
+                                        <Cell key={`cell-${index}`} fill={colors[index % colors.length]} />
+                                    ))}
+                                </Bar>
                             </BarChart>
                         </ResponsiveContainer>
+
                     </div>
                 )}
 

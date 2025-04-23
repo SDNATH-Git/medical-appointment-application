@@ -16,7 +16,7 @@ const Footer = () => {
     </>
 
     return (
-        <div className='bg-white py-14 px-5 md:px-20'>
+        <div className='bg-white shadow-xs py-14 px-5 md:px-20'>
 
             <div className='flex items-center gap-2 justify-center '>
                 <img className='w-10 h-10' src={Logoimg} alt="" />
