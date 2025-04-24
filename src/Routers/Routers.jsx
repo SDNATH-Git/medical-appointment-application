@@ -11,12 +11,19 @@ import Blogs from '../Pages/Blogs/Blogs';
 import Contact from '../Pages/Contact/Contact'
 import DoctorDetails from '../Pages/DoctorDetails/DoctorDetails';
 import Navbar from '../components/Navbar/Navbar';
+import Footer from '../components/Footer/Footer';
 
 export const router = createBrowserRouter([
     {
         path: "/",
         Component: Root,
-        errorElement: <ErrorPage></ErrorPage>,
+        errorElement: (
+            <>
+                <Navbar></Navbar>
+                <ErrorPage></ErrorPage>
+                <Footer></Footer>
+            </>
+        ),
 
         children: [
             {

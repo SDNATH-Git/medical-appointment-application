@@ -8,28 +8,28 @@ import { FaYoutube } from "react-icons/fa6";
 
 const Footer = () => {
     const Links = <>
-        <li className='mx-4 font-medium'>
+        <li className='md:mx-4 font-medium'>
             <NavLink
                 to="/"
-                className={({ isActive }) => isActive ? 'border-b-2 border-[#176AE5] text-[#176AE5]' : ''}
+                className={({ isActive }) => isActive ? ' border-b-2 border-[#176AE5] text-[#176AE5]' : ''}
             >Home</NavLink>
         </li>
         <li className='mx-4 font-medium'>
             <NavLink
                 to="/Bookings"
-                className={({ isActive }) => isActive ? 'border-b-2 border-[#176AE5] text-[#176AE5]' : ''}
+                className={({ isActive }) => isActive ? ' border-b-2 border-[#176AE5] text-[#176AE5]' : ''}
             >My-Bookings</NavLink>
         </li>
-        <li className='mx-4 font-medium'>
+        <li className='md:mx-4 font-medium'>
             <NavLink
                 to="/Blogs"
-                className={({ isActive }) => isActive ? 'border-b-2 border-[#176AE5] text-[#176AE5]' : ''}
+                className={({ isActive }) => isActive ? ' border-b-2 border-[#176AE5] text-[#176AE5]' : ''}
             >Blogs</NavLink>
         </li>
         <li className='mx-4 font-medium'>
             <NavLink
                 to="/Contact"
-                className={({ isActive }) => isActive ? 'border-b-2 border-[#176AE5] text-[#176AE5]' : ''}
+                className={({ isActive }) => isActive ? ' border-b-2 border-[#176AE5] text-[#176AE5]' : ''}
             >Contact Us</NavLink>
         </li>
     </>
