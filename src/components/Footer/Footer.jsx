@@ -1,6 +1,6 @@
 import React from 'react';
 import Logoimg from "../../assets/logo.png";
-import { Link } from 'react-router';
+import { NavLink } from 'react-router';
 import { FaFacebook } from "react-icons/fa";
 import { FaLinkedin } from "react-icons/fa";
 import { FaSquareXTwitter } from "react-icons/fa6";
@@ -8,11 +8,30 @@ import { FaYoutube } from "react-icons/fa6";
 
 const Footer = () => {
     const Links = <>
-        <Link to='/'><li className='mx-2 md:mx-4 font-mono   '>Home</li></Link>
-        <Link to='/Bookings'><li className='mx-2 md:mx-4 font-mono '>My-Bookings</li></Link>
-        <Link to='/Blogs'><li className='mx-2 md:mx-4 font-mono '>Blogs</li></Link>
-        <Link to='/Contact'><li className='mx-2 md:mx-4 font-mono '>Contact Us</li></Link>
-
+        <li className='mx-4 font-medium'>
+            <NavLink
+                to="/"
+                className={({ isActive }) => isActive ? 'border-b-2 border-[#176AE5] text-[#176AE5]' : ''}
+            >Home</NavLink>
+        </li>
+        <li className='mx-4 font-medium'>
+            <NavLink
+                to="/Bookings"
+                className={({ isActive }) => isActive ? 'border-b-2 border-[#176AE5] text-[#176AE5]' : ''}
+            >My-Bookings</NavLink>
+        </li>
+        <li className='mx-4 font-medium'>
+            <NavLink
+                to="/Blogs"
+                className={({ isActive }) => isActive ? 'border-b-2 border-[#176AE5] text-[#176AE5]' : ''}
+            >Blogs</NavLink>
+        </li>
+        <li className='mx-4 font-medium'>
+            <NavLink
+                to="/Contact"
+                className={({ isActive }) => isActive ? 'border-b-2 border-[#176AE5] text-[#176AE5]' : ''}
+            >Contact Us</NavLink>
+        </li>
     </>
 
     return (

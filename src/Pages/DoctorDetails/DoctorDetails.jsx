@@ -1,7 +1,7 @@
 import React from 'react';
 import { FaRegRegistered } from "react-icons/fa";
 import { BsExclamationSquare } from "react-icons/bs";
-import { useLoaderData, useParams } from 'react-router';
+import { Link, useLoaderData, useParams } from 'react-router';
 import { toast } from 'react-toastify';
 
 const DoctorDetails = () => {
@@ -84,10 +84,12 @@ const DoctorDetails = () => {
 
                         <h2 className='flex md:items-center gap-2 text-[#FFA000] bg-[#FFA0001A] p-3 rounded-3xl text-xs font-bold md:w-[85%]'><BsExclamationSquare size={16} /> Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</h2>
 
-                        <button onClick={handleAppointment}
-                            className='btn text-white bg-[#176AE5] my-4 rounded-3xl w-full'>
-                            Book Appointment Now
-                        </button>
+                        <Link to={'/Bookings'}>
+                            <button onClick={handleAppointment}
+                                className='btn text-white bg-[#176AE5] my-4 rounded-3xl w-full'>
+                                Book Appointment Now
+                            </button>
+                        </Link>
                     </div>
 
 

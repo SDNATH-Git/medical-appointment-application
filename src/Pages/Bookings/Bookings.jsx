@@ -21,6 +21,7 @@ const Bookings = () => {
         const updatedAppointments = appointments.filter(app => app.id !== id);
         localStorage.setItem('appointments', JSON.stringify(updatedAppointments));
         setAppointments(updatedAppointments);
+        toast.error('Doctor Appointment Cancel!');
     };
 
     // Chart Data Preparation

@@ -2,8 +2,8 @@ import React from 'react';
 import { MdOutlineDateRange } from "react-icons/md";
 
 const Blog = ({ blog }) => {
-    console.log(blog);
     const { id, question, answer, date } = blog;
+
     return (
         <div className='pb-10'>
             <div className='w-11/12 mx-auto rounded-3xl shadow-xs p-6 bg-white  '>
