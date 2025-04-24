@@ -29,6 +29,7 @@ export const router = createBrowserRouter([
             },
             {
                 path: "/Blogs",
+                loader: (() => fetch("./questiondata.json")),
                 Component: Blogs,
             },
             {
@@ -36,8 +37,8 @@ export const router = createBrowserRouter([
                 Component: Contact,
             },
             {
-                path:"/doctorDetails/:id",
-                loader:(()=>fetch("./doctordata.json")),
+                path: "/doctorDetails/:id",
+                loader: (() => fetch("./doctordata.json")),
                 Component: DoctorDetails,
             }
 

@@ -94,13 +94,13 @@ const Bookings = () => {
                                 key={doc.id}
                                 className=' bg-white rounded-xl shadow-xs p-6 border border-gray-200 mb-8'
                             >
-                                <div className='flex justify-between '>
+                                <div className='flex flex-col md:flex-row md:justify-between '>
                                     <div>
                                         <h3 className='text-lg font-bold'>{doc.name}</h3>
                                         <p className='text-sm text-gray-600'>{doc.education}</p>
                                         <p className='text-sm text-gray-600'>{doc.speciality}</p>
                                     </div>
-                                    <div className='text-right'>
+                                    <div className=''>
                                         <p className='text-md font-medium text-gray-800'>
                                             Appointment Fee: {doc.fee} Taka + Vat
                                         </p>

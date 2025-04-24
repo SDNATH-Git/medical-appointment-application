@@ -1,0 +1,33 @@
+[
+    {
+      "id": 1,
+      "question": "What is useState and how does it work in React?",
+      "answer": "useState is a Hook in React that allows functional components to have state variables. It returns an array with two elements: the current state value and a function to update it. When you call the update function, React re-renders the component with the new state value.",
+      "date": "2025-03-22"
+    },
+    {
+      "id": 2,
+      "question": "What is the purpose of useEffect in React?",
+      "answer": "useEffect is a Hook used to perform side effects in function components, such as data fetching, subscriptions, or manually changing the DOM. It runs after the render and can be controlled with a dependency array to determine when it should re-run.",
+      "date": "2025-03-22"
+    },
+    {
+      "id": 3,
+      "question": "What is a custom hook in React and when should you use one?",
+      "answer": "A custom hook is a JavaScript function that starts with 'use' and allows you to extract and reuse stateful logic across multiple components. You should use one when you want to share logic like form handling or fetching data between components without repeating code.",
+      "date": "2025-03-22"
+    },
+    {
+      "id": 4,
+      "question": "Difference between controlled and uncontrolled components? Which one is better?",
+      "answer": "Controlled components rely on React state to manage form inputs, while uncontrolled components use refs and the DOM. Controlled components offer more control and are better suited for dynamic and complex forms. Generally, controlled components are preferred in React.",
+      "date": "2025-03-22"
+    },
+    {
+      "id": 5,
+      "question": "Tell us something about useFormStatus()",
+      "answer": "useFormStatus is a hook from the React experimental API (commonly seen in frameworks like Next.js App Router with Server Actions). It provides information about the current form submission state, such as whether a form is pending. This helps show loading indicators or disable buttons during submission.",
+      "date": "2025-03-22"
+    }
+  ]
+
